@@ -2,6 +2,8 @@
 
 CER Solar è un’app Flutter pensata per supportare i membri di una Comunità Energetica Rinnovabile (CER) nell’ottimizzazione dei consumi energetici domestici.
 
+Creata da Filippo Botti, è vincitrice dell'hackathon organizzato all'Università di Parma da "EMS - Energia e Mobilità Sostenibile APS".
+
 L’app utilizza previsioni meteo open source per stimare le fasce orarie di maggiore produzione solare locale e suggerire quando utilizzare elettrodomestici energivori, come lavatrice, lavastoviglie o ricarica di veicoli elettrici.
 
 I file sono disponibili al seguente link SharePoint, si faccia riferimento alla data di modifica come timestamp di consegna dell'app Giovedi 14 maggio ore 18:28:
